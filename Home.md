@@ -1,1 +1,1 @@
-Welcome to the BotListHandler wiki!
+Welcome to the BotListHandler wiki! All relevant info is in the readme.
